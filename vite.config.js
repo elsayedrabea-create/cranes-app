@@ -2,12 +2,16 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// GitHub Pages serves the app from /cranes-app/
+// Web (GitHub Pages) is served from /cranes-app/.
+// BUILD_TARGET=app builds for the Capacitor phone app (served from the app's own root, no service worker).
+const isApp = process.env.BUILD_TARGET === 'app'
+
 export default defineConfig({
-  base: '/cranes-app/',
+  base: isApp ? '/' : '/cranes-app/',
   plugins: [
     react(),
     VitePWA({
+      disable: isApp,
       registerType: 'autoUpdate',
       includeAssets: ['favicon.png', 'icon-180.png'],
       manifest: {

@@ -14,6 +14,11 @@ npm install
 npm run dev
 ```
 
+## Android APK
+
+Every push to `main` builds a debug APK (GitHub Actions → release `latest-apk`).
+Local build needs Node 24, JDK 21 and the Android SDK: `npm run build:app && cd android && ./gradlew assembleDebug`.
+
 ## Roadmap
 1. App shell, crane register, install on phone ✅
 2. Supabase: login, 8 roles, offline queue

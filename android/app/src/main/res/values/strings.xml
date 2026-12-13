@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EZDK Cranes</string>
+    <string name="title_activity_main">EZDK Cranes</string>
+    <string name="package_name">com.ezdk.cranes</string>
+    <string name="custom_url_scheme">com.ezdk.cranes</string>
+</resources>

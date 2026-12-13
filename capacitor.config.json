@@ -1,0 +1,6 @@
+{
+  "appId": "com.ezdk.cranes",
+  "appName": "EZDK Cranes",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#14213d" }
+}
