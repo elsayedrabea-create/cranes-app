@@ -16,6 +16,12 @@ const DICT = {
     installIos: 'آيفون (Safari): زرار المشاركة ⬆︎ ← «إضافة إلى الشاشة الرئيسية».',
     version: 'الإصدار', notFound: 'الونش ده مش موجود', back: 'رجوع',
     offline: 'أنت أوفلاين – الأبليكشن شغال من النسخة المحفوظة',
+    open3d: 'افتح النموذج ثلاثي الأبعاد', twinHint: 'اسحب للتدوير، قرّب بإصبعين، اضغط على أي جزء',
+    parts: 'أجزاء الونش', healthOk: 'سليم', healthWarn: 'يحتاج متابعة', healthBad: 'خطر / عطل',
+    part_girder: 'الكمرات (الجسر)', part_wheels: 'العجل وعربات الأطراف', part_trolley: 'العربة (الترولي)',
+    part_hoist: 'الرافعة (الدرام والموتور)', part_brake: 'الفرامل', part_rope: 'الحبل السلك',
+    part_device: 'أداة الرفع (خطاف / مغناطيس / جردل)', part_cabin: 'الكابينة',
+    twinDummy: 'كل القراءات وهمية للتجربة.', span: 'البحر (المسافة بين القضبان)',
   },
   en: {
     appName: 'EZDK Cranes – Rebars',
@@ -32,6 +38,12 @@ const DICT = {
     installIos: 'iPhone (Safari): Share ⬆︎ → "Add to Home Screen".',
     version: 'Version', notFound: 'Crane not found', back: 'Back',
     offline: 'You are offline – running from the saved copy',
+    open3d: 'Open 3D twin', twinHint: 'Drag to rotate, pinch to zoom, tap a part',
+    parts: 'Crane parts', healthOk: 'Healthy', healthWarn: 'Needs attention', healthBad: 'Danger / fault',
+    part_girder: 'Girders (bridge)', part_wheels: 'Wheels and end carriages', part_trolley: 'Trolley',
+    part_hoist: 'Hoist (drum and motor)', part_brake: 'Brakes', part_rope: 'Wire rope',
+    part_device: 'Lifting device (hook / magnet / bucket)', part_cabin: 'Cabin',
+    twinDummy: 'All readings are dummy data for the pilot.', span: 'Span',
   },
 }
 

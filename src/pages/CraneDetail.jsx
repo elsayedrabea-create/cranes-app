@@ -31,6 +31,7 @@ export default function CraneDetail() {
           {rows.map(([k, v]) => (<div key={k}><dt>{k}</dt><dd>{v}</dd></div>))}
         </dl>
       </div>
+      <Link to={`/crane/${c.id}/3d`} className="secondary">🧊 {t('open3d')}</Link>
       <button className="primary" disabled>{t('reportBreakdown')} – {t('comingSoon')}</button>
     </>
   )

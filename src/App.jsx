@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
 import { useLang } from './i18n.jsx'
 import Home from './pages/Home.jsx'
@@ -6,6 +6,9 @@ import Cranes from './pages/Cranes.jsx'
 import CraneDetail from './pages/CraneDetail.jsx'
 import Breakdowns from './pages/Breakdowns.jsx'
 import More from './pages/More.jsx'
+
+// three.js is large, so the 3D twin loads only when opened.
+const Twin = lazy(() => import('./pages/Twin.jsx'))
 
 function useOnline() {
   const [online, setOnline] = useState(navigator.onLine)
@@ -39,6 +42,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/cranes" element={<Cranes />} />
           <Route path="/crane/:id" element={<CraneDetail />} />
+          <Route path="/crane/:id/3d" element={<Suspense fallback={<div className="muted">…</div>}><Twin /></Suspense>} />
           <Route path="/breakdowns" element={<Breakdowns />} />
           <Route path="/more" element={<More />} />
           <Route path="*" element={<Home />} />
